@@ -1,0 +1,313 @@
+{
+  "project": "agrochain-data-platform",
+  "generated_at_utc": "2026-11-27T21:54:51Z",
+  "seed": 42,
+  "date_range": {
+    "start_month": "2025-11",
+    "end_month": "2026-10"
+  },
+  "columns": [
+    "batch_id",
+    "harvest_date",
+    "region_code",
+    "commodity_code",
+    "supplier_code",
+    "quality_grade",
+    "harvested_qty",
+    "delivered_qty",
+    "weight_unit",
+    "lead_time_hours",
+    "selling_price_idr",
+    "logistics_cost_idr"
+  ],
+  "summary": {
+    "total_files": 12,
+    "total_raw_rows": 3972,
+    "clean_rows": 3652,
+    "total_anomaly_rows": 320,
+    "overall_anomaly_rate_pct": 8.06,
+    "expected_valid_after_cleaning": 3852,
+    "anomaly_breakdown": {
+      "exact_duplicate_batch": {
+        "count": 60,
+        "pct_of_total": 1.51
+      },
+      "mixed_weight_units": {
+        "count": 80,
+        "pct_of_total": 2.01
+      },
+      "inconsistent_date_format": {
+        "count": 60,
+        "pct_of_total": 1.51
+      },
+      "dirty_text_casing": {
+        "count": 60,
+        "pct_of_total": 1.51
+      },
+      "quarantine_fatal_rows": {
+        "count": 60,
+        "pct_of_total": 1.51
+      }
+    },
+    "quarantine_subtype_breakdown": {
+      "non_positive_harvest_qty": 15,
+      "delivered_exceeds_harvested": 15,
+      "missing_batch_id": 15,
+      "unknown_commodity_code": 15
+    }
+  },
+  "monthly_files": [
+    {
+      "filename": "harvest_logs_2025_11.csv",
+      "month": "2025-11",
+      "raw_rows": 319,
+      "clean_rows": 293,
+      "total_anomaly_rows": 26,
+      "anomaly_rate_pct": 8.15,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 6,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 2,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2025_12.csv",
+      "month": "2025-12",
+      "raw_rows": 318,
+      "clean_rows": 292,
+      "total_anomaly_rows": 26,
+      "anomaly_rate_pct": 8.18,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 6,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 2,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_01.csv",
+      "month": "2026-01",
+      "raw_rows": 322,
+      "clean_rows": 296,
+      "total_anomaly_rows": 26,
+      "anomaly_rate_pct": 8.07,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 6,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 2,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_02.csv",
+      "month": "2026-02",
+      "raw_rows": 341,
+      "clean_rows": 314,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 7.92,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 2
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_03.csv",
+      "month": "2026-03",
+      "raw_rows": 339,
+      "clean_rows": 312,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 7.96,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 2,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_04.csv",
+      "month": "2026-04",
+      "raw_rows": 329,
+      "clean_rows": 302,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 8.21,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 2,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_05.csv",
+      "month": "2026-05",
+      "raw_rows": 335,
+      "clean_rows": 308,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 8.06,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 2,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_06.csv",
+      "month": "2026-06",
+      "raw_rows": 339,
+      "clean_rows": 312,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 7.96,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 2
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_07.csv",
+      "month": "2026-07",
+      "raw_rows": 336,
+      "clean_rows": 309,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 8.04,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 2,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_08.csv",
+      "month": "2026-08",
+      "raw_rows": 335,
+      "clean_rows": 308,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 8.06,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 2,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_09.csv",
+      "month": "2026-09",
+      "raw_rows": 336,
+      "clean_rows": 309,
+      "total_anomaly_rows": 27,
+      "anomaly_rate_pct": 8.04,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 7,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 2,
+        "unknown_commodity_code": 1
+      }
+    },
+    {
+      "filename": "harvest_logs_2026_10.csv",
+      "month": "2026-10",
+      "raw_rows": 323,
+      "clean_rows": 297,
+      "total_anomaly_rows": 26,
+      "anomaly_rate_pct": 8.05,
+      "anomalies": {
+        "exact_duplicate_batch": 5,
+        "mixed_weight_units": 6,
+        "inconsistent_date_format": 5,
+        "dirty_text_casing": 5,
+        "quarantine_fatal_rows": 5
+      },
+      "quarantine_subtypes": {
+        "non_positive_harvest_qty": 1,
+        "delivered_exceeds_harvested": 1,
+        "missing_batch_id": 1,
+        "unknown_commodity_code": 2
+      }
+    }
+  ]
+}

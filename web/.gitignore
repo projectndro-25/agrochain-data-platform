@@ -1,0 +1,14 @@
+# Local Dependencies & Build Output
+node_modules/
+dist/
+
+# Cloudflare Wrangler & Local Secrets
+.wrangler/
+.dev.vars
+.env
+.env.*
+
+# TypeScript & OS Artifacts
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
