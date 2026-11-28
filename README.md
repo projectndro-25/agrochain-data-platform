@@ -4,7 +4,7 @@ End-to-end Indonesian agribusiness Data Engineering and Analytics platform inges
 
 | Resource | Location / Target |
 | :--- | :--- |
-| Live Dashboard (Cloudflare Pages) | `https://agrochain-data-platform.pages.dev` |
+| Live Dashboard (Cloudflare Pages) | [https://agrochain.hendrahernawan.my.id](https://agrochain.hendrahernawan.my.id) |
 | Warehouse Star Schema DDL | `sql/01_schema.sql` |
 | Analytical SQL Views (5 Views) | `sql/02_analytical_views.sql` |
 | Curated Business Insights SQL (6 Queries) | `sql/03_business_insights.sql` |
